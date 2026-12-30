@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-19",
+  "offers": {
+    "6": {
+      "url": "https://5ka.ru/catalog/ovsyanka-kashi--251C53137/",
+      "title": "Хлопья Nordic 5 минут варки овсяные 400г",
+      "price": 27999,
+      "weight": false,
+      "pack": 400
+    },
+    "7": {
+      "url": "https://5ka.ru/catalog/tvorog--251C51981/",
+      "title": "Творог рассыпчатый ЭкоНива 5% БЗМЖ 750г",
+      "price": 31499,
+      "weight": false,
+      "pack": 750
+    },
+    "10": {
+      "url": "https://5ka.ru/catalog/smetana-maslo-yaytsa--251C70952/",
+      "title": "Масло сливочное Простоквашино 82% БЗМЖ 180г",
+      "price": 37999,
+      "weight": false,
+      "pack": 180
+    },
+    "12": {
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "title": "Филе куриное охлажденное",
+      "price": 49999,
+      "weight": true,
+      "pack": 1000
+    },
+    "16": {
+      "url": "https://5ka.ru/catalog/svezhie-ovoshchi--251C58552/",
+      "title": "Томаты Розовые Отборные Азербайджан",
+      "price": 31999,
+      "weight": true,
+      "pack": 1000
+    },
+    "21": {
+      "url": "https://5ka.ru/catalog/ovoshchnye-konservy--251C70905/",
+      "title": "Фасоль красная Global Village 400г",
+      "price": 15599,
+      "weight": false,
+      "pack": 400
+    },
+    "41": {
+      "url": "https://5ka.ru/catalog/yogurt--251C66453/",
+      "title": "Йогурт Teos греческий 2% 250г",
+      "price": 10499,
+      "weight": false,
+      "pack": 250
+    },
+    "46": {
+      "url": "https://5ka.ru/catalog/maslo--251C52030/",
+      "title": "Масло топленое Гиагинский МЗ 99% БЗМЖ, 400г",
+      "price": 72799,
+      "weight": false,
+      "pack": 400
+    },
+    "47": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр Вкус & Польза Моцарелла шарики 45% БЗМЖ 180г",
+      "price": 12999,
+      "weight": false,
+      "pack": 180
+    },
+    "48": {
+      "url": "https://5ka.ru/catalog/tvyordyy-polutvyordyy--251C51986/",
+      "title": "Пармезан Dolce Granto Deluxe 34% БЗМЖ 200г",
+      "price": 63999,
+      "weight": false,
+      "pack": 200
+    },
+    "50": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр Mlekara Sabac Сербская Брынза 40% 230г",
+      "price": 18900,
+      "weight": false,
+      "pack": 230
+    },
+    "52": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр Дары Адыгеи Адыгейский 45% БЗМЖ",
+      "price": 12999,
+      "weight": true,
+      "pack": 100
+    },
+    "53": {
+      "url": "https://5ka.ru/catalog/tvyordyy-polutvyordyy--251C51986/",
+      "title": "Сыр Брест-Литовск Чеддер полутвердый 45% БЗМЖ 200г",
+      "price": 32999,
+      "weight": false,
+      "pack": 200
+    },
+    "55": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр Усадьба Деревягино Камамбер Фитнес с белой плесенью мягкий 30% БЗМЖ, 125г",
+      "price": 29999,
+      "weight": false,
+      "pack": 125
+    },
+    "56": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр мягкий President Бри с белой плесенью 60% БЗМЖ 200г",
+      "price": 48999,
+      "weight": false,
+      "pack": 200
+    },
+    "58": {
+      "url": "https://5ka.ru/catalog/tvorozhnyy-i-slivochnyy--251C40234/",
+      "title": "Сыр творожный Almette с зеленью 60% БЗМЖ 150г",
+      "price": 13999,
+      "weight": false,
+      "pack": 150
+    },
+    "61": {
+      "url": "https://5ka.ru/catalog/myagkiy--251C51987/",
+      "title": "Сыр Bonfesto маскарпоне 78% БЗМЖ 500г",
+      "price": 84999,
+      "weight": false,
+      "pack": 500
+    },
+    "64": {
+      "url": "https://5ka.ru/catalog/svezhie-ovoshchi--251C58552/",
+      "title": "Перец красный сладкий",
+      "price": 25999,
+      "weight": true,
+      "pack": 1000
+    },
+    "68": {
+      "url": "https://5ka.ru/catalog/svezhie-ovoshchi--251C58552/",
+      "title": "Капуста Брокколи",
+      "price": 37999,
+      "weight": true,
+      "pack": 1000
+    },
+    "69": {
+      "url": "https://5ka.ru/catalog/svezhie-ovoshchi--251C58552/",
+      "title": "Капуста цветная свежая",
+      "price": 35499,
+      "weight": true,
+      "pack": 1000
+    },
+    "74": {
+      "url": "https://5ka.ru/catalog/svezhie-ovoshchi--251C58552/",
+      "title": "Редис красный 500г",
+      "price": 17999,
+      "weight": false,
+      "pack": 500
+    },
+    "95": {
+      "url": "https://5ka.ru/catalog/ovoshchi-zelen--251C39536/",
+      "title": "Петрушка Global Village 100г",
+      "price": 11999,
+      "weight": false,
+      "pack": 100
+    },
+    "96": {
+      "url": "https://5ka.ru/catalog/ovoshchi-zelen--251C39536/",
+      "title": "Кинза Global Village 30г",
+      "price": 7999,
+      "weight": false,
+      "pack": 30
+    },
+    "97": {
+      "url": "https://5ka.ru/catalog/ovoshchi-zelen--251C39536/",
+      "title": "Лук Global Village зеленый 100г",
+      "price": 9999,
+      "weight": false,
+      "pack": 100
+    },
+    "102": {
+      "url": "https://5ka.ru/catalog/zelen--251C66450/",
+      "title": "Шпинат мини 125г",
+      "price": 20799,
+      "weight": false,
+      "pack": 125
+    },
+    "107": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Груши Конференция",
+      "price": 25999,
+      "weight": true,
+      "pack": 1000
+    },
+    "109": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Мандарины",
+      "price": 19999,
+      "weight": true,
+      "pack": 1000
+    },
+    "110": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Лимоны Global Village Узбекистан 2шт 250 г",
+      "price": 12999,
+      "weight": false,
+      "pack": 250
+    },
+    "111": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Лайм Global Village 2шт 150 г",
+      "price": 12999,
+      "weight": false,
+      "pack": 150
+    },
+    "112": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Грейпфрут красный",
+      "price": 15999,
+      "weight": true,
+      "pack": 1000
+    },
+    "113": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Киви",
+      "price": 14900,
+      "weight": true,
+      "pack": 1000
+    },
+    "114": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Манго спелое",
+      "price": 29999,
+      "weight": true,
+      "pack": 1000
+    },
+    "115": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Ананас спелый",
+      "price": 29999,
+      "weight": true,
+      "pack": 1000
+    },
+    "116": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Авокадо",
+      "price": 29999,
+      "weight": true,
+      "pack": 1000
+    },
+    "117": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Виноград Шайн Мускат нефритовый",
+      "price": 34999,
+      "weight": true,
+      "pack": 1000
+    },
+    "123": {
+      "url": "https://5ka.ru/catalog/yagody--251C51908/",
+      "title": "Черешня Артфрут сердце, 150г",
+      "price": 39999,
+      "weight": false,
+      "pack": 150
+    },
+    "124": {
+      "url": "https://5ka.ru/catalog/yagody--251C51908/",
+      "title": "Клубника Маркет Fresh, 250г",
+      "price": 43699,
+      "weight": false,
+      "pack": 250
+    },
+    "125": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Голубика 125г",
+      "price": 27999,
+      "weight": false,
+      "pack": 125
+    },
+    "127": {
+      "url": "https://5ka.ru/catalog/yagody--251C51908/",
+      "title": "Малина Artfruit 250г",
+      "price": 75999,
+      "weight": false,
+      "pack": 250
+    },
+    "137": {
+      "url": "https://5ka.ru/catalog/frukty--251C70923/",
+      "title": "Помело розовое",
+      "price": 16999,
+      "weight": true,
+      "pack": 1000
+    },
+    "138": {
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "title": "Тушка цыпленка охлажденная",
+      "price": 24499,
+      "weight": true,
+      "pack": 1000
+    },
+    "139": {
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "title": "Бедро цыпленка Петелинка охлажденное",
+      "price": 37999,
+      "weight": true,
+      "pack": 1000
+    },
+    "140": {
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "title": "Голень куриная Троекурово охлажденная 900г",
+      "price": 41599,
+      "weight": false,
+      "pack": 900
+    },
+    "141": {
+      "url": "https://5ka.ru/catalog/kuritsa--251C52253/",
+      "title": "Крылья Первая свежесть локтевая часть",
+      "price": 46799,
+      "weight": true,
+      "pack": 1000
+    },
+    "142": {
+      "url": "https://5ka.ru/catalog/farsh-iz-kuritsy-indeyki--251C52409/",
+      "title": "Фарш Петелинка Премиум из филе грудки охлажденный 450г",
+      "price": 22999,
+      "weight": false,
+      "pack": 450
+    },
+    "145": {
+      "url": "https://5ka.ru/catalog/indeyka--251C52254/",
+      "title": "Филе грудки индейки ИндиЛайт без кости охлажденное, 500г",
+      "price": 43699,
+      "weight": false,
+      "pack": 500
+    },
+    "146": {
+      "url": "https://5ka.ru/catalog/farsh-iz-kuritsy-indeyki--251C52409/",
+      "title": "Фарш из мяса индеек Пава-Пава Нежный охлажденный, 450г",
+      "price": 28999,
+      "weight": false,
+      "pack": 450
+    },
+    "147": {
+      "url": "https://5ka.ru/catalog/myaso-ptitsa-kolbasy--251C54484/",
+      "title": "Гуляш из говядины Сытные угодья охлажденный, 400г",
+      "price": 38999,
+      "weight": false,
+      "pack": 400
+    },
+    "148": {
+      "url": "https://5ka.ru/catalog/farsh-polufabrikaty--251C52396/",
+      "title": "Фарш говяжий Самсон охлаждённый 750г",
+      "price": 93599,
+      "weight": false,
+      "pack": 750
+    },
+    "151": {
+      "url": "https://5ka.ru/catalog/svinina--251C39018/",
+      "title": "Вырезка свиная Слово Мясника охлажденная",
+      "price": 59999,
+      "weight": true,
+      "pack": 1000
+    },
+    "154": {
+      "url": "https://5ka.ru/catalog/farsh-polufabrikaty--251C52396/",
+      "title": "Фарш Самсон домашний охлажденный 400г",
+      "price": 33299,
+      "weight": false,
+      "pack": 400
+    },
+    "159": {
+      "url": "https://5ka.ru/catalog/kolbasa-sosiski--251C71878/",
+      "title": "Ветчина Рублевский Для завтрака вареная 400г",
+      "price": 29999,
+      "weight": false,
+      "pack": 400
+    },
+    "160": {
+      "url": "https://5ka.ru/catalog/kolbasa-sosiski--251C71878/",
+      "title": "Сосиски Папа может с индейкой из мяса птицы 270г",
+      "price": 12499,
+      "weight": false,
+      "pack": 270
+    },
+    "162": {
+      "url": "https://5ka.ru/catalog/kolbasa--251C70908/",
+      "title": "Колбаса варёная Егорьевская КГФ Докторская категория А, 450г",
+      "price": 34999,
+      "weight": false,
+      "pack": 450
+    },
+    "168": {
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "title": "Форель радужная потрошеная с головой охлажденная",
+      "price": 139900,
+      "weight": true,
+      "pack": 1000
+    },
+    "170": {
+      "url": "https://5ka.ru/catalog/ryba-zamorozhennaya--251C62265/",
+      "title": "Треска Borealis филе без кожи замороженное 750г",
+      "price": 124900,
+      "weight": false,
+      "pack": 750
+    },
+    "171": {
+      "url": "https://5ka.ru/catalog/ryba-zamorozhennaya--251C62265/",
+      "title": "Минтай Fish House филе без кожи замороженное 600г",
+      "price": 36399,
+      "weight": false,
+      "pack": 600
+    },
+    "172": {
+      "url": "https://5ka.ru/catalog/ryba--251C53035/",
+      "title": "Хек Fish House тушка замороженная 800г",
+      "price": 50899,
+      "weight": false,
+      "pack": 800
+    },
+    "174": {
+      "url": "https://5ka.ru/catalog/ryba-palochki-krevetki--251C70910/",
+      "title": "Сельдь Матиас Оригинал филе в масле 400г",
+      "price": 25990,
+      "weight": false,
+      "pack": 400
+    },
+    "178": {
+      "url": "https://5ka.ru/catalog/ryba-zamorozhennaya--251C62265/",
+      "title": "Филе тилапии Agama свежемороженое, 400г",
+      "price": 57599,
+      "weight": false,
+      "pack": 400
+    },
+    "180": {
+      "url": "https://5ka.ru/catalog/moreprodukty--251C62266/",
+      "title": "Креветки Бухта изобилия Королевские 50/70 варено-мороженые 1кг",
+      "price": 52499,
+      "weight": false,
+      "pack": 1000
+    },
+    "181": {
+      "url": "https://5ka.ru/catalog/moreprodukty--251C62266/",
+      "title": "Кальмар командорский Borealis мороженый тушка, 650г",
+      "price": 61999,
+      "weight": false,
+      "pack": 650
+    },
+    "183": {
+      "url": "https://5ka.ru/catalog/moreprodukty--251C62266/",
+      "title": "Крабовые палочки Vici Снежный краб пастеризованные 170г",
+      "price": 19499,
+      "weight": false,
+      "pack": 170
+    },
+    "184": {
+      "url": "https://5ka.ru/catalog/ryba--251C13077/",
+      "title": "Форель Русское Море филе-кусок слабосоленая 200г",
+      "price": 76999,
+      "weight": false,
+      "pack": 200
+    },
+    "192": {
+      "url": "https://5ka.ru/catalog/makarony-krupy--251C52952/",
+      "title": "Киноа Мистраль 500г",
+      "price": 57999,
+      "weight": false,
+      "pack": 500
+    },
+    "198": {
+      "url": "https://5ka.ru/catalog/bobovye--251C53130/",
+      "title": "Чечевица Мистраль смесь красной и жёлтой, 450г",
+      "price": 21899,
+      "weight": false,
+      "pack": 450
+    },
+    "199": {
+      "url": "https://5ka.ru/catalog/bobovye--251C53130/",
+      "title": "Нут Мистраль для хумуса и восточной кухни 450 г",
+      "price": 10999,
+      "weight": false,
+      "pack": 450
+    },
+    "200": {
+      "url": "https://5ka.ru/catalog/bobovye--251C66447/",
+      "title": "Фасоль Мистраль красная мелкая 450г",
+      "price": 21999,
+      "weight": false,
+      "pack": 450
+    },
+    "201": {
+      "url": "https://5ka.ru/catalog/bobovye--251C53130/",
+      "title": "Горох Мистраль желтый колотый 900г",
+      "price": 13599,
+      "weight": false,
+      "pack": 900
+    },
+    "216": {
+      "url": "https://5ka.ru/catalog/lavash-i-lepeshki--251C13212/",
+      "title": "Лаваш МосХлеб Армянский круглый, 6х50г",
+      "price": 10999,
+      "weight": false,
+      "pack": 300
+    },
+    "217": {
+      "url": "https://5ka.ru/catalog/lavash-i-lepeshki--251C13212/",
+      "title": "Лепешки Mission пшеничные оригинальные 250г",
+      "price": 11499,
+      "weight": false,
+      "pack": 250
+    },
+    "228": {
+      "url": "https://5ka.ru/catalog/rybnye-konservy--251C53494/",
+      "title": "Шпроты Вкусные Консервы в масле 175г",
+      "price": 31999,
+      "weight": false,
+      "pack": 175
+    },
+    "230": {
+      "url": "https://5ka.ru/catalog/rybnye-konservy--251C53494/",
+      "title": "Печень трески Nord Pilgrim атлантической 115г",
+      "price": 34999,
+      "weight": false,
+      "pack": 115
+    },
+    "235": {
+      "url": "https://5ka.ru/catalog/ovoshchnye-konservy--251C51938/",
+      "title": "Икра Лукашинские кабачковая по-домашнему 460г",
+      "price": 20799,
+      "weight": false,
+      "pack": 460
+    },
+    "255": {
+      "url": "https://5ka.ru/catalog/pechene--251C43486/",
+      "title": "Печенье Юбилейное Традиционное 403г",
+      "price": 12999,
+      "weight": false,
+      "pack": 403
+    },
+    "261": {
+      "url": "https://5ka.ru/catalog/orekhi-semechki--251C13069/",
+      "title": "Ядра Mixbar арахиса жареные 200г",
+      "price": 9999,
+      "weight": false,
+      "pack": 200
+    },
+    "262": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C13469/",
+      "title": "Грецкий орех Mix Bar 100г",
+      "price": 9999,
+      "weight": false,
+      "pack": 100
+    },
+    "263": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C13469/",
+      "title": "Миндаль очищенный",
+      "price": 16990,
+      "weight": true,
+      "pack": 100
+    },
+    "264": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C13469/",
+      "title": "Фундук",
+      "price": 16990,
+      "weight": true,
+      "pack": 100
+    },
+    "265": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C13469/",
+      "title": "Кешью",
+      "price": 21990,
+      "weight": true,
+      "pack": 100
+    },
+    "266": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C51646/",
+      "title": "Фисташки Семушка соленые жареные 90г",
+      "price": 34999,
+      "weight": false,
+      "pack": 90
+    },
+    "268": {
+      "url": "https://5ka.ru/catalog/semechki--251C51917/",
+      "title": "Семена подсолнечника Ciko Gigant полосатые жареные с солью 100г",
+      "price": 11499,
+      "weight": false,
+      "pack": 100
+    },
+    "269": {
+      "url": "https://5ka.ru/catalog/semena-i-superfudy--251C58561/",
+      "title": "Ядра семян тыквы Вкус & Польза 150г",
+      "price": 22899,
+      "weight": false,
+      "pack": 150
+    },
+    "273": {
+      "url": "https://5ka.ru/catalog/orekhi-sukhofrukty--251C13469/",
+      "title": "Изюм Красная цена 100г",
+      "price": 4299,
+      "weight": false,
+      "pack": 100
+    },
+    "274": {
+      "url": "https://5ka.ru/catalog/sukhofrukty--251C51926/",
+      "title": "Курага",
+      "price": 17490,
+      "weight": true,
+      "pack": 100
+    },
+    "275": {
+      "url": "https://5ka.ru/catalog/sukhofrukty--251C51926/",
+      "title": "Чернослив Grand Master б/к 630г",
+      "price": 70799,
+      "weight": false,
+      "pack": 630
+    },
+    "276": {
+      "url": "https://5ka.ru/catalog/sukhofrukty--251C51926/",
+      "title": "Финики Семушка Королевские сушёные, 150г",
+      "price": 40999,
+      "weight": false,
+      "pack": 150
+    },
+    "293": {
+      "url": "https://5ka.ru/catalog/sol--251C53158/",
+      "title": "Соль поваренная пищевая мелкая 1кг",
+      "price": 2999,
+      "weight": false,
+      "pack": 1000
+    },
+    "304": {
+      "url": "https://5ka.ru/catalog/zamorozhennye-produkty--251C13821/",
+      "title": "Пельмени Сибирская Коллекция мини с телятиной категория Б 700г",
+      "price": 49999,
+      "weight": false,
+      "pack": 700
+    },
+    "305": {
+      "url": "https://5ka.ru/catalog/zamorozhennye-produkty--251C13821/",
+      "title": "Вареники У Палыча с вишней 450г",
+      "price": 44799,
+      "weight": false,
+      "pack": 450
+    },
+    "317": {
+      "url": "https://5ka.ru/catalog/soki-nektary--251C13456/",
+      "title": "Сок Добрый яблоко 1л",
+      "price": 12499,
+      "weight": false,
+      "pack": 1000
+    },
+    "318": {
+      "url": "https://5ka.ru/catalog/soki-nektary--251C13456/",
+      "title": "Сок Я Апельсин с мякотью 0.97л",
+      "price": 32299,
+      "weight": false,
+      "pack": 970
+    },
+    "319": {
+      "url": "https://5ka.ru/catalog/soki-nektary--251C13456/",
+      "title": "Сок Santal томатный с мякотью с солью 1л",
+      "price": 19799,
+      "weight": false,
+      "pack": 1000
+    },
+    "33": {
+      "url": "https://5ka.ru/catalog/kefir-ayran--251C39015/",
+      "title": "Айран Халамилк 1% БЗМЖ 500мл",
+      "price": 7299,
+      "weight": false,
+      "pack": 500
+    }
+  }
+}

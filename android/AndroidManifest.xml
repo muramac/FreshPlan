@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.INTERNET"/>
+<application android:allowBackup="false" android:label="FreshPlan" android:icon="@drawable/icon" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<provider android:name=".Shot" android:authorities="local.freshplan.camera" android:exported="false" android:grantUriPermissions="true"/>
+<activity android:name=".Main" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>

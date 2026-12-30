@@ -1,0 +1,347 @@
+{
+  "0": [
+    "moloko",
+    "/items/produkty/molochka/moloko/moloko-prostokvashino-0-93-l",
+    930
+  ],
+  "1": [
+    "yayca",
+    "/items/produkty/molochka/yayca/yaytsa-s1-okskoe-10-sht",
+    10
+  ],
+  "3": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/ris-natsional-900-g",
+    900
+  ],
+  "4": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/grechnevaya-krupa-mistral-900-g",
+    900
+  ],
+  "5": [
+    "makarony",
+    "/items/produkty/bakaleya/makarony/makaronyi-makfa-450-g",
+    450
+  ],
+  "6": [
+    "hlopya-myusli-kashi",
+    "/items/produkty/bakaleya/hlopya-myusli-kashi/hlopya-yasno-solnyishko-500-g",
+    500
+  ],
+  "7": [
+    "tvorog",
+    "/items/produkty/molochka/tvorog/tvorog-savushkin-125-g",
+    125
+  ],
+  "8": [
+    "smetana",
+    "/items/produkty/molochka/smetana/smetana-prostokvashino-300-g",
+    300
+  ],
+  "9": [
+    "muka-smesi-dlya-vypechki",
+    "/items/produkty/bakaleya/muka-smesi-dlya-vypechki/muka-makfa-1-kg",
+    1000
+  ],
+  "10": [
+    "slivochnoe-maslo",
+    "/items/produkty/molochka/slivochnoe-maslo/slivochnoe-maslo-ekomilk-180-g",
+    180
+  ],
+  "11": [
+    "hleb",
+    "/items/produkty/hleb/baton-cheremushki-400-g",
+    400
+  ],
+  "20": [
+    "yogurt",
+    "/items/produkty/molochka/yogurt/yogurt-chudo-260-g",
+    260
+  ],
+  "28": [
+    "muka-smesi-dlya-vypechki",
+    "/items/produkty/bakaleya/muka-smesi-dlya-vypechki/sahar-russkiy-sahar-500-g",
+    500
+  ],
+  "29": [
+    "maslo-podsolnechnoe",
+    "/items/produkty/bakaleya/maslo-podsolnechnoe/maslo-podsolnechnoe-oleyna-1-l",
+    1000
+  ],
+  "31": [
+    "slivki",
+    "/items/produkty/molochka/slivki/slivki-domik-v-derevne-0-48-l",
+    480
+  ],
+  "33": [
+    "kislomolochka",
+    "/items/produkty/molochka/kislomolochka/ayran-dolgoletie-0-5-l",
+    500
+  ],
+  "34": [
+    "kislomolochka",
+    "/items/produkty/molochka/kislomolochka/tan-rostagroeksport-1-l",
+    1000
+  ],
+  "45": [
+    "sgushchennoe-moloko",
+    "/items/produkty/molochka/sgushchennoe-moloko/sgushhennoe-moloko-alekseevskoe-360-g",
+    360
+  ],
+  "58": [
+    "syr",
+    "/items/produkty/molochka/syr/syir-tvorozhnyiy-violette-140-g",
+    140
+  ],
+  "59": [
+    "syr",
+    "/items/produkty/molochka/syr/syir-plavlenyiy-karat-90-g",
+    90
+  ],
+  "141": [
+    "farsh-i-polufabrikaty",
+    "/items/produkty/myaso-i-ptica/farsh-i-polufabrikaty/kryilo-ozyorka-900-g",
+    900
+  ],
+  "158": [
+    "delikatesy-i-vetchina",
+    "/items/produkty/myasnaya-produkciya/delikatesy-i-vetchina/bekon-cherkizovo-180-g",
+    180
+  ],
+  "159": [
+    "delikatesy-i-vetchina",
+    "/items/produkty/myasnaya-produkciya/delikatesy-i-vetchina/vetchina-indilayt-120-g",
+    120
+  ],
+  "160": [
+    "sosiski-i-sardelki",
+    "/items/produkty/myasnaya-produkciya/sosiski-i-sardelki/sosiski-indilayt-440-g",
+    440
+  ],
+  "161": [
+    "sosiski-i-sardelki",
+    "/items/produkty/myasnaya-produkciya/sosiski-i-sardelki/sardelki-remit-460-g",
+    460
+  ],
+  "162": [
+    "kolbasy",
+    "/items/produkty/myasnaya-produkciya/kolbasy/kolbasa-varenaya-papa-mozhet-400-g",
+    400
+  ],
+  "163": [
+    "kolbasy",
+    "/items/produkty/myasnaya-produkciya/kolbasy/kolbasa-syirokopchenaya-cherkizovo-85-g",
+    85
+  ],
+  "165": [
+    "delikatesy-i-vetchina",
+    "/items/produkty/myasnaya-produkciya/delikatesy-i-vetchina/salo-chernyiy-kaban-95-g",
+    95
+  ],
+  "170": [
+    "ryba",
+    "/items/produkty/ryba-moreprodukty-ikra/ryba/treska-spinka-borealis-400-g",
+    400
+  ],
+  "174": [
+    "rybnye-konservy",
+    "/items/produkty/bakaleya/konservy/rybnye-konservy/seld-matias-260-g",
+    260
+  ],
+  "180": [
+    "moreprodukty",
+    "/items/produkty/ryba-moreprodukty-ikra/moreprodukty/krevetka-ochishhennyiy-buhta-izobiliya-300-g",
+    300
+  ],
+  "187": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/psheno-uvelka-400-g",
+    400
+  ],
+  "188": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/perlovka-global-village-400-g",
+    400
+  ],
+  "189": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/mannaya-krupa-mistral-450-g",
+    450
+  ],
+  "190": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/bulgur-uvelka-400-g",
+    400
+  ],
+  "196": [
+    "krupy",
+    "/items/produkty/bakaleya/krupy/krupa-pshenichnaya-global-village-400-g",
+    400
+  ],
+  "203": [
+    "hlopya-myusli-kashi",
+    "/items/produkty/bakaleya/hlopya-myusli-kashi/granola-matti-250-g",
+    250
+  ],
+  "204": [
+    "hlopya-myusli-kashi",
+    "/items/produkty/bakaleya/hlopya-myusli-kashi/myusli-matti-250-g",
+    250
+  ],
+  "215": [
+    "hleb",
+    "/items/produkty/hleb/baget-fazer-120-g",
+    120
+  ],
+  "216": [
+    "hleb",
+    "/items/produkty/hleb/lavash-mission-270-g",
+    270
+  ],
+  "217": [
+    "hleb",
+    "/items/produkty/hleb/tortilya-mission-250-g",
+    250
+  ],
+  "221": [
+    "hleb",
+    "/items/produkty/hleb/bulochki-kolomenskiy-180-g",
+    180
+  ],
+  "225": [
+    "ketchup-tomatnaya-pasta",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/ketchup-tomatnaya-pasta/tomatnaya-pasta-pomidorka-70-g",
+    70
+  ],
+  "226": [
+    "olivki-i-masliny",
+    "/items/produkty/bakaleya/konservy/olivki-i-masliny/olivki-bondyuel-300-g",
+    300
+  ],
+  "227": [
+    "olivki-i-masliny",
+    "/items/produkty/bakaleya/konservy/olivki-i-masliny/maslinyi-bondyuel-300-g",
+    300
+  ],
+  "228": [
+    "rybnye-konservy",
+    "/items/produkty/bakaleya/konservy/rybnye-konservy/shprotyi-vkusnyie-konservyi-160-g",
+    160
+  ],
+  "243": [
+    "muka-smesi-dlya-vypechki",
+    "/items/produkty/bakaleya/muka-smesi-dlya-vypechki/razryihlitel-dr-bakers-10-g",
+    10
+  ],
+  "245": [
+    "muka-smesi-dlya-vypechki",
+    "/items/produkty/bakaleya/muka-smesi-dlya-vypechki/zhelatin-restoriya-10-g",
+    10
+  ],
+  "246": [
+    "muka-smesi-dlya-vypechki",
+    "/items/produkty/bakaleya/muka-smesi-dlya-vypechki/vanilnyiy-sahar-dr-bakers-2-g",
+    2
+  ],
+  "261": [
+    "orehi",
+    "/items/produkty/orehi/arahis-twister-100-g",
+    100
+  ],
+  "263": [
+    "orehi",
+    "/items/produkty/orehi/mindal-krasnaya-tsena-100-g",
+    100
+  ],
+  "264": [
+    "orehi",
+    "/items/produkty/orehi/funduk-krasnaya-tsena-60-g",
+    60
+  ],
+  "265": [
+    "orehi",
+    "/items/produkty/orehi/keshyu-krasnaya-tsena-100-g",
+    100
+  ],
+  "266": [
+    "orehi",
+    "/items/produkty/orehi/fistashki-vkus-polza-40-g",
+    40
+  ],
+  "267": [
+    "orehi",
+    "/items/produkty/orehi/kedrovyiy-oreh-vkus-polza-40-g",
+    40
+  ],
+  "268": [
+    "semechki",
+    "/items/produkty/semechki/semechki-podsolnechnyie-ot-martina-150-g",
+    150
+  ],
+  "277": [
+    "maslo-olivkovoe-i-prochie",
+    "/items/produkty/bakaleya/maslo-olivkovoe-i-prochie/maslo-olivkovoe-filippo-berio-0-5-l",
+    500
+  ],
+  "283": [
+    "ketchup-tomatnaya-pasta",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/ketchup-tomatnaya-pasta/ketchup-heinz-320-g",
+    320
+  ],
+  "284": [
+    "gorchica-hren-adzhika",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/gorchica-hren-adzhika/gorchitsa-maheev-140-g",
+    140
+  ],
+  "285": [
+    "gorchica-hren-adzhika",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/gorchica-hren-adzhika/hren-maheev-140-g",
+    140
+  ],
+  "288": [
+    "sous",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/sous/sous-pesto-premissimo-190-g",
+    190
+  ],
+  "289": [
+    "gorchica-hren-adzhika",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/gorchica-hren-adzhika/adzhika-maheev-140-g",
+    140
+  ],
+  "291": [
+    "sous",
+    "/items/produkty/bakaleya/ketchup-sous-mayonez/sous/sous-syirnyiy-heinz-200-g",
+    200
+  ],
+  "304": [
+    "pelmeni-i-manty",
+    "/items/produkty/myasnaya-produkciya/pelmeni-i-manty/pelmeni-miratorg-700-g",
+    700
+  ],
+  "305": [
+    "pelmeni-i-manty",
+    "/items/produkty/myasnaya-produkciya/pelmeni-i-manty/vareniki-sibirskaya-kollektsiya-500-g",
+    500
+  ],
+  "307": [
+    "zamorozka-ovoshchi-griby",
+    "/items/produkty/zamorozka/zamorozka-ovoshchi-griby/ovoshhnaya-smes-vitamin-400-g",
+    400
+  ],
+  "309": [
+    "zamorozka-ovoshchi-griby",
+    "/items/produkty/zamorozka/zamorozka-ovoshchi-griby/kartofel-we-fry-700-g",
+    700
+  ],
+  "312": [
+    "farsh-i-polufabrikaty",
+    "/items/produkty/myaso-i-ptica/farsh-i-polufabrikaty/naggetsyi-miratorg-250-g",
+    250
+  ],
+  "313": [
+    "farsh-i-polufabrikaty",
+    "/items/produkty/myaso-i-ptica/farsh-i-polufabrikaty/kotletyi-petelinka-500-g",
+    500
+  ]
+}
